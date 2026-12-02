@@ -676,7 +676,7 @@ bool VaiwuPet::deserialize(const std::string& data, std::uint64_t nowMs)
     stats_.discipline = clamp01(discipline);
     stats_.weightKg = std::clamp(weight, kMinWeightKg, kMaxWeightKg);
     stats_.ageSeconds = age;
-    stats_.coins = std::min(coins, kMaxCoins);
+    stats_.coins = std::min<std::uint32_t>(coins, kMaxCoins);
     life_ = static_cast<LifeState>(life);
     sick_ = sick != 0;
     rpg_ = rpg;
