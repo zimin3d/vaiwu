@@ -390,9 +390,7 @@ const char* tr_(Str id)
 
 const lv_image_dsc_t* spriteFor(CharacterId character, Emotion emotion)
 {
-    // vaiwu_sprites holds the procedural sprites of the first seven characters.
-    // Characters added later (Vesper) show Aoi until their sprites are generated.
-    constexpr unsigned kSpriteCharacterRows = 7U;
+    constexpr unsigned kSpriteCharacterRows = 8U;
     unsigned c = static_cast<unsigned>(character);
     unsigned e = static_cast<unsigned>(emotion);
     if (c >= kSpriteCharacterRows) c = 0U;
